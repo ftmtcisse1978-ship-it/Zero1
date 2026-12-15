@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4a90e2">
+  <title>SocialMVP</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner hidden">
+    ⚠️ Hors ligne — les actions seront synchronisées automatiquement
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <h1 class="logo" onclick="go('feed')">SocialMVP</h1>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <div id="view-auth" class="view"></div>
+    <div id="view-feed" class="view hidden"></div>
+    <div id="view-create" class="view hidden"></div>
+    <div id="view-profile" class="view hidden"></div>
+    <div id="view-verify" class="view hidden"></div>
+    <div id="view-admin" class="view hidden"></div>
+    <div id="view-account" class="view hidden"></div>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
